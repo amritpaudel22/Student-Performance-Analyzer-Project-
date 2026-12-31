@@ -34,14 +34,14 @@ print("Mean Squared Error (MSE):", round(mse,2))
 print("Root Mean Squared Error (RMSE):", round(rmse,2))
 print("R2 Score(model accuracy):", round(r2,4))
 
-#histogram
-# plt.figure(figsize=(10,6))
-# plt.hist(data['Study_Hours_per_Week'],bins=30,color='red',edgecolor='black')
-# plt.title('Final Score Distribution')
-# plt.xlabel("Distribution of Scores")
-# plt.ylabel('no.of students')
-# plt.grid(True)
-# plt.show()
+# histogram
+plt.figure(figsize=(10,6))
+plt.hist(data['Study_Hours_per_Week'],bins=30,color='red',edgecolor='black')
+plt.title('Final Score Distribution')
+plt.xlabel("Distribution of Scores")
+plt.ylabel('no.of students')
+plt.grid(True)
+plt.show()
 
 #scatterd plot 
 # plt.figure(figsize=(10,6))
