@@ -44,13 +44,13 @@ plt.grid(True)
 plt.show()
 
 #scatterd plot 
-# plt.figure(figsize=(10,6))
-# plt.scatter(X,y,color='blue',label='Scatter plot of Final score')
-# plt.title('Model Prediction vs Actual score')
-# plt.xlabel(" Study Hours Per week")
-# plt.ylabel('actual scores')
-# plt.grid(True)
-# plt.show()
+plt.figure(figsize=(10,6))
+plt.scatter(X,y,color='blue',label='Scatter plot of Final score')
+plt.title('Model Prediction vs Actual score')
+plt.xlabel(" Study Hours Per week")
+plt.ylabel('actual scores')
+plt.grid(True)
+plt.show()
 
 new_hour=[15,85,80,75,80,77,5,7.9]
 pred=model.predict([new_hour])
